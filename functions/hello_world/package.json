@@ -1,0 +1,9 @@
+{
+	"name": "hello_world",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "nataliia.horbyk@demo3.crmium.com",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}

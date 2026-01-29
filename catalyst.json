@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "targets": [
+      "hello_world",
+      "contacts_api",
+      "crm_api"
+    ],
+    "ignore": [],
+    "source": "functions"
+  }
+}

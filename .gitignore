@@ -1,0 +1,6 @@
+node_modules/
+.build/
+catalyst-debug.log
+.env
+*.log
+.DS_Store

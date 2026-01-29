@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "38201000000110265",
+      "name": "HC-Onboarding",
+      "domain": {
+        "id": "10117351164",
+        "name": "hc-onboarding-895917027.development"
+      },
+      "timezone": "Europe/Kyiv",
+      "env": [
+        {
+          "idx": 1,
+          "id": "895917027",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

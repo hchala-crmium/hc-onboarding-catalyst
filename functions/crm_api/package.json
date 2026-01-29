@@ -1,0 +1,10 @@
+{
+	"name": "crm_api",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "nataliia.horbyk@demo3.crmium.com",
+	"dependencies": {
+		"node-fetch": "^2.7.0",
+		"zcatalyst-sdk-node": "^3.1.1"
+	}
+}

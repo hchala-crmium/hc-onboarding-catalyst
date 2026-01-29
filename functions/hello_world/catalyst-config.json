@@ -1,0 +1,11 @@
+{
+	"deployment": {
+		"name": "hello_world",
+		"stack": "node20",
+		"type": "advancedio",
+		"env_variables": {}
+	},
+	"execution": {
+		"main": "index.js"
+	}
+}
